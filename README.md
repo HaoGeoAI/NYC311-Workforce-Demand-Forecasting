@@ -6,7 +6,6 @@ Forecasting hourly service demand as a public-data prototype for workforce plann
 
 This project uses NYC 311 service requests as a proxy for operational demand. The goal is to forecast hourly request volume by borough so a workforce planning team can anticipate staffing needs, identify high-risk demand periods, and connect demand forecasts to capacity planning.
 
-The project was designed for a Chase-style Workforce Planning Data Science use case: demand forecasting, feature engineering, model comparison, explainability, final holdout testing, and productionization.
 
 ## Business Problem
 
@@ -18,7 +17,6 @@ Workforce planning teams need to answer:
 - Where does the model fail, especially during peak demand?
 - How can a notebook prototype become a reusable production pipeline?
 
-In a real bank setting, the same framework could apply to call-center contacts, back-office work items, branch appointments, fraud cases, or digital support requests.
 
 ## Data
 
@@ -278,7 +276,3 @@ NYC311-Workforce-Demand-Forecasting/
 ├── requirements.txt
 └── SETUP.md
 ```
-
-## Interview Summary
-
-This project demonstrates an end-to-end workforce demand forecasting workflow: public-data problem framing, time-aware validation, leakage-controlled feature engineering, baseline comparison, LightGBM modeling, explainability, holdout testing, and production deployment structure. The final model achieved about 14.17% WAPE on the untouched holdout set, with peak-hour underforecasting identified as the main limitation to address before operational staffing automation.
