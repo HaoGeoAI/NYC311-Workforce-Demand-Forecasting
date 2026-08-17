@@ -1,0 +1,25 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated and large local data
+data/raw/
+data/interim/
+data/processed/
+
+# Local runtime state
+mlruns/
+mlartifacts/
+mlflow.db
+logs/
+docs/interview/rendered/
+
+# Model artifacts
+artifacts/*.joblib
+!artifacts/nyc311_wfp_final_lightgbm_model.joblib

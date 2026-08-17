@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="34" font-size="22" font-family="Arial" font-weight="bold">Average Citywide Hourly Demand Profile</text>
+<line x1="70" y1="400" x2="870" y2="400" stroke="#111827"/>
+<line x1="70" y1="60" x2="70" y2="400" stroke="#111827"/>
+<polyline points="70.0,203.4 104.8,269.6 139.6,309.9 174.3,328.1 209.1,332.8 243.9,321.9 278.7,271.8 313.5,183.4 348.3,103.5 383.0,67.2 417.8,60.0 452.6,66.5 487.4,79.8 522.2,88.5 557.0,93.0 591.7,97.6 626.5,107.2 661.3,122.9 696.1,133.7 730.9,138.4 765.7,139.9 800.4,126.1 835.2,118.9 870.0,162.8" fill="none" stroke="#2563EB" stroke-width="4"/>
+<g font-family="Arial" font-size="13">
+<text x="70" y="435">0</text>
+<text x="462.0" y="435">12</text>
+<text x="852" y="435">23</text>
+<text x="18" y="68">864</text>
+<text x="18" y="400">0</text>
+</g>
+</svg>

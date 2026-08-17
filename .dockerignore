@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Keep Docker builds small. The compose service mounts these directories at runtime.
+data/
+artifacts/
+mlruns/
+mlartifacts/
+logs/
+

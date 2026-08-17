@@ -1,0 +1,7 @@
+column,classification,action
+request_count,target,"predict, never include in X"
+phone_requests / online_requests / mobile_requests,same-hour target components,exclude direct values; use lagged values only
+median_resolution_hours,post-arrival outcome proxy,exclude for first model; later use lagged workload proxy only
+created_hour,timestamp identifier,keep for sorting and reporting; derive calendar features
+rolling features,history summary,must use shift(1) before rolling to exclude current hour
+validation/holdout rows,future periods,not used for EDA decisions or model tuning beyond assigned validation

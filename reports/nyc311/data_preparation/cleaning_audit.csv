@@ -1,0 +1,4 @@
+split,input_rows,invalid_created_rows,duplicate_rows,invalid_borough_rows,output_rows,valid_location_rate
+train,5314795,0,0,4233,5310562,0.9826091852425411
+validation,508675,0,0,628,508047,0.9808620068615699
+holdout,307416,0,0,380,307036,0.9812269570994933

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="10" y="32" font-size="22" font-family="Arial" font-weight="bold">Training Demand by Borough</text>
+<g font-family="Arial"><text x="10" y="141" font-size="16">BROOKLYN</text><rect x="190" y="116" width="630" height="38" fill="#2563EB"/><text x="828" y="141" font-size="15">1,591,430</text><text x="10" y="253" font-size="16">QUEENS</text><rect x="190" y="228" width="509" height="38" fill="#2563EB"/><text x="707" y="253" font-size="15">1,286,351</text><text x="10" y="85" font-size="16">BRONX</text><rect x="190" y="60" width="465" height="38" fill="#2563EB"/><text x="663" y="85" font-size="15">1,174,890</text><text x="10" y="197" font-size="16">MANHATTAN</text><rect x="190" y="172" width="414" height="38" fill="#2563EB"/><text x="612" y="197" font-size="15">1,048,172</text><text x="10" y="309" font-size="16">STATEN ISLAND</text><rect x="190" y="284" width="83" height="38" fill="#2563EB"/><text x="281" y="309" font-size="15">209,719</text></g>
+</svg>

@@ -1,0 +1,49 @@
+{
+  "model": "LightGBM",
+  "selected_tuning_row": "LightGBM_config_5",
+  "metric": "validation MAE",
+  "mae": 13.4861900113502,
+  "wape": 0.1433438757856873,
+  "parameters": {
+    "n_estimators": 1000,
+    "learning_rate": 0.025,
+    "num_leaves": 63,
+    "min_child_samples": 20,
+    "subsample": 0.95,
+    "colsample_bytree": 0.95,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.1
+  },
+  "categorical_features": [
+    "borough",
+    "day_of_week"
+  ],
+  "numeric_features": [
+    "hour",
+    "day_of_week_num",
+    "month",
+    "is_weekend",
+    "is_business_hour",
+    "is_morning_peak",
+    "is_evening_peak",
+    "is_month_start",
+    "is_month_end",
+    "lag_1h_request_count",
+    "lag_2h_request_count",
+    "lag_3h_request_count",
+    "lag_24h_request_count",
+    "lag_48h_request_count",
+    "lag_168h_request_count",
+    "rolling_mean_3h",
+    "rolling_mean_24h",
+    "rolling_std_24h",
+    "rolling_std_168h",
+    "lag_24h_phone_requests",
+    "lag_24h_online_requests",
+    "lag_24h_mobile_requests"
+  ],
+  "target": "request_count",
+  "scope": "NYC311 hourly borough demand",
+  "holdout_used": false,
+  "selection_note": "LightGBM retained for deployability despite ExtraTrees slightly lower validation MAE in 06-1."
+}
